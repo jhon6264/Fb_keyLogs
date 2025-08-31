@@ -1,0 +1,17 @@
+/vendor/
+/node_modules/
+npm-debug.log
+yarn-error.log
+.env
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+/.vagrant
+.phpunit.cache
+.idea
+.DS_Store
+/public/storage
+/storage/*.key
+.env.backup
+.env.local
+.env.production
